@@ -1,0 +1,14 @@
+artifact_uri: file:C:/Users/HP/project8/mlruns/700786090749950069/12de7c36154d41f5b2e67928b5876d79/artifacts
+end_time: 1758996702707
+entry_point_name: ''
+experiment_id: '700786090749950069'
+lifecycle_stage: active
+run_id: 12de7c36154d41f5b2e67928b5876d79
+run_name: RandomForest
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758996682862
+status: 3
+tags: []
+user_id: HP

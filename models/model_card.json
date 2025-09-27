@@ -1,0 +1,22 @@
+{
+  "model_type": "Delivery Time Prediction",
+  "features": {
+    "numeric": [
+      "Agent_Age",
+      "Agent_Rating",
+      "distance_km",
+      "order_hour",
+      "order_dow"
+    ],
+    "categorical": [
+      "Weather",
+      "Traffic",
+      "Vehicle",
+      "Area",
+      "Category"
+    ]
+  },
+  "target": "Delivery_Time",
+  "training_samples": 43739,
+  "model_info": "Best performing model from comparison"
+}

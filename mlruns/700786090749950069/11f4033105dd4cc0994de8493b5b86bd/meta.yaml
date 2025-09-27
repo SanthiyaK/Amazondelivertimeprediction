@@ -1,0 +1,14 @@
+artifact_uri: file:C:/Users/HP/project8/mlruns/700786090749950069/11f4033105dd4cc0994de8493b5b86bd/artifacts
+end_time: 1758996331214
+entry_point_name: ''
+experiment_id: '700786090749950069'
+lifecycle_stage: active
+run_id: 11f4033105dd4cc0994de8493b5b86bd
+run_name: LinearRegression
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758996330474
+status: 4
+tags: []
+user_id: HP

@@ -1,0 +1,14 @@
+artifact_uri: file:C:/Users/HP/project8/mlruns/700786090749950069/e031fe4bb6de4119a949d646c548a601/artifacts
+end_time: 1758996769010
+entry_point_name: ''
+experiment_id: '700786090749950069'
+lifecycle_stage: active
+run_id: e031fe4bb6de4119a949d646c548a601
+run_name: GradientBoosting
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758996754533
+status: 3
+tags: []
+user_id: HP

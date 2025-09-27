@@ -1,0 +1,10 @@
+artifact_location: file:C:/Users/HP/project8/mlruns/700786090749950069/models/m-f4ebb9f4ed3d47f49f9aed92136b6dc7/artifacts
+creation_timestamp: 1758996683172
+experiment_id: '700786090749950069'
+last_updated_timestamp: 1758996702644
+model_id: m-f4ebb9f4ed3d47f49f9aed92136b6dc7
+model_type: null
+name: model
+source_run_id: 12de7c36154d41f5b2e67928b5876d79
+status: 2
+status_message: null
